@@ -19,3 +19,4 @@ On Monday, the game engine and the client worked almost the whole night together
 On Tuesday, we got the game engine and the client connected again. The client recognizes the switching roles of the two users. The game has not been implemented yet but the structure is there. 
 
 #### 12/05
+On Wednesday, we collaborated with the game engine team to get the game incorporated. It was estimated that by 9:30PM, 60% of the functionality had been added to the codebase. We also got socket.io testing to finally start working. 
