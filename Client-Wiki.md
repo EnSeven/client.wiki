@@ -1,12 +1,19 @@
 The client server communicates with both the game engine and the API. It sends the results of a user logging into the database and pings the game engine Socket IO server once a game has started. 
 
-#### 11/20
+#### 11/27
 Today was mostly a research day. We finished getting our server connected to Heroku and Travis tests running. Mike researched how to get command prompts working in the terminal and Ashley and Brandon researched how to use Socket.IO.
 
-#### 11/21
+#### 11/28
 Today we get our mock server.js and client.js files talking with one another. We got the username/password prompt working (with the password is hidden). Our client.js file is able to post to the API and sends back the user data or error. 
 
-#### 11/22
+#### 11/29
 Today we got our client.js file talking with the game engine's server via Heroku. That took most of the evening as we were testing it as we were going and ran into some roadblocks that required sufficient researching. 
 
 #### 12/01
+In the morning we had all three systems talking to one another. About halfway through the day, we found out that our flow was incorrect. The client should never be speaking to the API. So the client and the game engine had to refactor their code quite a bit. The API calls that were in the client codebase were given to the game engine to add to their codebase. At the end of the day, no one was synced up.
+
+#### 12/03
+
+#### 12/04
+
+#### 12/05
