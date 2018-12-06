@@ -13,6 +13,7 @@ Today we got our client.js file talking with the game engine's server via Heroku
 In the morning we had all three systems talking to one another. About halfway through the day, we found out that our flow was incorrect. The client should never be speaking to the API. So the client and the game engine had to refactor their code quite a bit. The API calls that were in the client codebase were given to the game engine to add to their codebase. At the end of the day, no one was synced up.
 
 #### 12/03
+On Monday, the game engine and the client worked almost the whole night together testing the code bases to try and get them reconnected. We researched how to allow for command line inputs as well. 
 
 #### 12/04
 
