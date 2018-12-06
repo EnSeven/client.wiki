@@ -1,4 +1,4 @@
-The client server communicates with both the game engine and the API. It sends the results of a user logging into the database and pings the game engine Socket IO server once a game has started. 
+The client server communicates with the game server only. There is no direct interaction with the API. The client sends the results of a user logging in to the game server and further communicates with that server via Socket.io to allow for the game to be shown to the players. 
 
 #### 11/27
 Today was mostly a research day. We finished getting our server connected to Heroku and Travis tests running. Mike researched how to get command prompts working in the terminal and Ashley and Brandon researched how to use Socket.IO.
