@@ -16,5 +16,6 @@ In the morning we had all three systems talking to one another. About halfway th
 On Monday, the game engine and the client worked almost the whole night together testing the code bases to try and get them reconnected. We researched how to allow for command line inputs as well. 
 
 #### 12/04
+On Tuesday, we got the game engine and the client connected again. The client recognizes the switching roles of the two users. The game has not been implemented yet but the structure is there. 
 
 #### 12/05
